@@ -1,0 +1,5 @@
+{
+  "name": "Celo AI Scribble Arena",
+  "description": "A blockchain-styled drawing game where you draw words and the AI (Gemini) tries to guess them to win the staked pool. Optimized for Celo MiniPay.",
+  "requestFramePermissions": []
+}
